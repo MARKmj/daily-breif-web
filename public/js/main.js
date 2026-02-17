@@ -55,12 +55,12 @@ const briefData = {
                 items: [
                     {
                         title: "独立开发者的2025：我为什么还在做客服系统",
-                        desc: "在2025年，投入到一个看起来并不"性感"的方向——客服系统的思考",
+                        desc: "在2025年，投入到一个看起来并不'性感'的方向——客服系统的思考",
                         url: "https://www.cnblogs.com/sheng_chao/p/19431954"
                     },
                     {
-                        title: "产品经理的"AI+创业"指南，一人顶一个团队",
-                        desc: "硅谷和独立开发者圈子正在流行的"一人企业"模式",
+                        title: "产品经理的'AI+创业'指南，一人顶一个团队",
+                        desc: "硅谷和独立开发者圈子正在流行的'一人企业'模式",
                         url: "https://blog.csdn.net/weixin_42610673/article/details/156388529"
                     },
                     {
@@ -182,32 +182,30 @@ function getAvailableDates() {
 function renderBrief(date) {
     const data = briefData[date];
     if (!data) {
-        document.getElementById('briefContent').innerHTML = '
-            <div class="loading"><p>该日期暂无数据</p></div>
-        ';
+        document.getElementById('briefContent').innerHTML = '<div class="loading"><p>该日期暂无数据</p></div>';
         return;
     }
 
     document.getElementById('currentDate').textContent = data.date;
     document.getElementById('updateTime').textContent = data.updateTime;
 
-    const html = data.categories.map(cat => `
-        <section class="category-section category-${cat.id}">
-            <div class="category-header">
-                <span class="category-icon">${cat.icon}</span>
-                <h2 class="category-title">${cat.name}</h2>
-            </div>
-            <div class="news-list">
-                ${cat.items.map(item => `
-                    <article class="news-item">
-                        <h3 class="news-title">${item.title}</h3>
-                        <p class="news-desc">${item.desc}</p>
-                        <a href="${item.url}" target="_blank" rel="noopener" class="news-link">阅读原文</a>
-                    </article>
-                `).join('')}
-            </div>
-        </section>
-    `).join('');
+    const html = data.categories.map(cat => {
+        const itemsHtml = cat.items.map(item => {
+            return '<article class="news-item">' +
+                '<h3 class="news-title">' + item.title + '</h3>' +
+                '<p class="news-desc">' + item.desc + '</p>' +
+                '<a href="' + item.url + '" target="_blank" rel="noopener" class="news-link">阅读原文</a>' +
+            '</article>';
+        }).join('');
+        
+        return '<section class="category-section category-' + cat.id + '">' +
+            '<div class="category-header">' +
+                '<span class="category-icon">' + cat.icon + '</span>' +
+                '<h2 class="category-title">' + cat.name + '</h2>' +
+            '</div>' +
+            '<div class="news-list">' + itemsHtml + '</div>' +
+        '</section>';
+    }).join('');
 
     document.getElementById('briefContent').innerHTML = html;
 }
@@ -216,7 +214,7 @@ function renderBrief(date) {
 let currentDateIndex = 0;
 const dates = getAvailableDates();
 
-document.getElementById('prevDate').addEventListener('click', () => {
+document.getElementById('prevDate').addEventListener('click', function() {
     if (currentDateIndex < dates.length - 1) {
         currentDateIndex++;
         renderBrief(dates[currentDateIndex]);
@@ -224,7 +222,7 @@ document.getElementById('prevDate').addEventListener('click', () => {
     }
 });
 
-document.getElementById('nextDate').addEventListener('click', () => {
+document.getElementById('nextDate').addEventListener('click', function() {
     if (currentDateIndex > 0) {
         currentDateIndex--;
         renderBrief(dates[currentDateIndex]);
