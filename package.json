@@ -1,0 +1,14 @@
+{
+  "name": "daily-brief-web",
+  "version": "1.0.0",
+  "description": "每日日报网站 - AI科技、跨境电商、产品创业",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build needed'",
+    "start": "npx serve ."
+  },
+  "keywords": ["daily", "brief", "news", "AI", "ecommerce", "startup"],
+  "author": "Mario",
+  "license": "MIT"
+}

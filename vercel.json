@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "daily-brief",
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/$1"
+    }
+  ]
+}
