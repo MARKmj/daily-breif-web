@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>每日日报 - Daily Brief</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">📰</span>
+                <h1>每日日报</h1>
+            </div>
+            <p class="tagline">AI科技 · 跨境电商 · 产品创业</p>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="date-nav">
+                <button class="nav-btn" id="prevDate">← 前一天</button>
+                <span class="current-date" id="currentDate">2026年2月17日</span>
+                <button class="nav-btn" id="nextDate">后一天 →</button>
+            </div>
+
+            <div class="brief-content" id="briefContent">
+                <!-- 日报内容将在这里动态加载 -->
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>每日自动更新 · 保留最近7天记录</p>
+            <p class="update-time">最后更新: <span id="updateTime">2026-02-17 08:00</span></p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
