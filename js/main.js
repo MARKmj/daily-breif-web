@@ -2,7 +2,7 @@
 const briefData = {
     "2026-02-17": {
         date: "2026年2月17日",
-        updateTime: "2026-02-17 08:00",
+        updateTime: "2026-02-17 17:35",
         categories: [
             {
                 id: "ai",
@@ -10,9 +10,9 @@ const briefData = {
                 icon: "🤖",
                 items: [
                     {
-                        title: "2025年人工智能发展回顾：开辟AI新场景",
-                        desc: "生命科学、医学科学、化学科学、工程材料、信息科学等领域AI应用新进展",
-                        url: "https://news.sciencenet.cn/htmlnews/2026/1/558263.shtm"
+                        title: "2025年10月19日全球AI前沿动态",
+                        desc: "国内讯飞星火、蚂蚁Ling-1T等模型突破，字节Self-Forcing++实现4分钟长视频生成",
+                        url: "https://blog.csdn.net/ld326/article/details/153597090"
                     },
                     {
                         title: "回顾2025年：人工智能领域最值得关注的议题",
@@ -32,19 +32,19 @@ const briefData = {
                 icon: "🛒",
                 items: [
                     {
-                        title: "跨境店铺保证金政策（东南亚）",
-                        desc: "TikTok Shop跨境卖家需支付保证金才能开展业务，平台有权在特定情况下使用保证金赔偿损失",
-                        url: "https://seller.tiktokglobalshop.com/university/essay?knowledge_id=6837863836616450"
+                        title: "TikTok Shop 加强内容质量管控",
+                        desc: "2025年跨境卖家合规运营新规解读与应对策略",
+                        url: "https://www.ingstart.com/blog/29319.html"
+                    },
+                    {
+                        title: "2025 TikTok Shop入驻全流程及注意事项",
+                        desc: "飞跨浏览器整理的跨境入驻指南",
+                        url: "https://www.feikua.net/knowledge/1037.html"
                     },
                     {
                         title: "跨境电商新风口：2025年TikTok Shop发展趋势解读",
                         desc: "2025年TikTok Shop全球GMV突破232亿美元，覆盖17个站点",
                         url: "https://www.kuajingyan.com/article/29842"
-                    },
-                    {
-                        title: "TikTok Shop跨境电商卖家必读：2025年政策解读",
-                        desc: "墨西哥、巴西、日本站相继上线，欧盟、东南亚入驻限制放宽",
-                        url: "https://www.eccang.com/news/4546"
                     }
                 ]
             },
@@ -54,17 +54,17 @@ const briefData = {
                 icon: "💡",
                 items: [
                     {
-                        title: "从普通产品经理到独立开发者的转型之路",
-                        desc: "被迫转型成开发者的第一年经历分享",
-                        url: "https://m.okjike.com/users/51456703-4824-4632-83E6-3E897D4111C9"
+                        title: "独立开发者的2025：我为什么还在做客服系统",
+                        desc: "在2025年，投入到一个看起来并不"性感"的方向——客服系统的思考",
+                        url: "https://www.cnblogs.com/sheng_chao/p/19431954"
                     },
                     {
                         title: "产品经理的"AI+创业"指南，一人顶一个团队",
-                        desc: "一人企业模式正在流行——极简组织结构，降低对外部资本和人力的依赖",
+                        desc: "硅谷和独立开发者圈子正在流行的"一人企业"模式",
                         url: "https://blog.csdn.net/weixin_42610673/article/details/156388529"
                     },
                     {
-                        title: "从产品经理到开源作者：技术创业心路历程",
+                        title: "从产品经理到开源作者：我的技术创业心路历程",
                         desc: "大龄产品经理的技术创业转型，从开源项目到AI时代重构",
                         url: "https://zhuanlan.zhihu.com/p/1926613608294496072"
                     }
