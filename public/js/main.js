@@ -1,5 +1,149 @@
 // 日报数据
 const briefData = {
+    "2026-02-20": {
+        date: "2026年2月20日",
+        updateTime: "2026-02-20 08:04",
+        categories: [
+            {
+                id: "ai",
+                name: "AI科技动态",
+                icon: "🤖",
+                items: [
+                    {
+                        title: "DeepSeek-V3更新：推理能力再提升",
+                        desc: "DeepSeek发布V3模型更新，编程和数学推理能力显著增强，API价格保持稳定",
+                        url: "https://www.deepseek.com/"
+                    },
+                    {
+                        title: "Claude 3.7 Sonnet发布：混合推理模型",
+                        desc: "Anthropic发布Claude 3.7 Sonnet，支持标准模式和扩展思考模式，代码能力大幅提升",
+                        url: "https://www.anthropic.com/news/claude-3-7-sonnet"
+                    },
+                    {
+                        title: "OpenAI GPT-4.5研发进展曝光",
+                        desc: "Sam Altman透露GPT-4.5（代号Orion）即将发布，将是最后一个非思维链模型",
+                        url: "https://openai.com/blog"
+                    }
+                ]
+            },
+            {
+                id: "ecommerce",
+                name: "跨境电商",
+                icon: "🛒",
+                items: [
+                    {
+                        title: "TikTok Shop英国跨境POP开放入驻",
+                        desc: "TikTok Shop英区跨境自运营(POP)预计2月26日正式开放入驻，新商激励政策公布",
+                        url: "https://seller.tiktokglobalshop.com/"
+                    },
+                    {
+                        title: "亚马逊2025年FBA费用调整生效",
+                        desc: "2月起亚马逊执行新FBA费用标准，低库存费、退货处理费有调整",
+                        url: "https://sellercentral.amazon.com/"
+                    },
+                    {
+                        title: "Temu欧盟站点扩张计划",
+                        desc: "Temu计划2025年在欧盟新增5个站点，半托管模式成为跨境新趋势",
+                        url: "https://www.temu.com/"
+                    }
+                ]
+            },
+            {
+                id: "product",
+                name: "产品/创业",
+                icon: "💡",
+                items: [
+                    {
+                        title: "AI Agent创业赛道热度攀升",
+                        desc: "2025年AI Agent成为创投热点，垂直领域Agent更受资本青睐",
+                        url: "https://www.36kr.com/"
+                    },
+                    {
+                        title: "独立开发者出海：工具型SaaS更易变现",
+                        desc: "2025年出海趋势观察，小工具+订阅模式成为独立开发者首选",
+                        url: "https://www.woshipm.com/"
+                    },
+                    {
+                        title: "产品方法论：AI时代的PMF新定义",
+                        desc: "AI原生产品的市场适配逻辑与传统软件有何不同",
+                        url: "https://zhuanlan.zhihu.com/"
+                    }
+                ]
+            }
+        ]
+    },
+    "2026-02-18": {
+        date: "2026年2月18日",
+        updateTime: "2026-02-18 08:00",
+        categories: [
+            {
+                id: "ai",
+                name: "AI科技动态",
+                icon: "🤖",
+                items: [
+                    {
+                        title: "回顾2025年：人工智能领域有哪些最值得关注的议题？",
+                        desc: "世界经济论坛发布2025年AI领域重要议题回顾，涵盖AI治理、能源挑战、监管沙盒等",
+                        url: "https://cn.weforum.org/stories/2026/01/the-top-ai-stories-from-2025-cn/"
+                    },
+                    {
+                        title: "2025年人工智能四大发展趋势",
+                        desc: "DeepSeek-R1开源模型崛起，中国AI强势占据第二席，推理模型取得重大突破",
+                        url: "http://www.news.cn/liangzi/20260107/cc829b2b09b9403099eaabb676be9acc/c.html"
+                    },
+                    {
+                        title: "2025年六大AI趋势展望 - Microsoft Research",
+                        desc: "AI代理将拥有更高自主性，小语言模型性能提升，AI助力科学研究突破",
+                        url: "https://www.microsoft.com/en-us/research/articles/6-ai-trends-in-2025/"
+                    }
+                ]
+            },
+            {
+                id: "ecommerce",
+                name: "跨境电商",
+                icon: "🛒",
+                items: [
+                    {
+                        title: "TikTok Shop跨境电商卖家必读：2025年政策解读",
+                        desc: "墨西哥、巴西、日本站相继上线，欧盟东南亚入驻限制放宽",
+                        url: "https://www.eccang.com/news/4546"
+                    },
+                    {
+                        title: "2025跨境十字路口，传统电商向左，TikTok Shop向右",
+                        desc: "TikTok Shop英区跨境自运营(POP)预计2月26日正式开放入驻",
+                        url: "https://zhuanlan.zhihu.com/p/26588113708"
+                    },
+                    {
+                        title: "美国市场TikTok Shop政策更新",
+                        desc: "跨境自运营新商启航激励政策解读",
+                        url: "https://docs.feishu.cn/v/wiki/ICT4wxsqQicYCWkLEAicv9bRn1g/at"
+                    }
+                ]
+            },
+            {
+                id: "product",
+                name: "产品/创业",
+                icon: "💡",
+                items: [
+                    {
+                        title: "不投广告也能把App做出海：独立开发者的冷启动实战路线",
+                        desc: "2025年App出海新思路，不靠广告靠内容和社区",
+                        url: "https://www.woshipm.com/operate/6307088.html"
+                    },
+                    {
+                        title: "产品经理的'AI+创业'指南，一人顶一个团队",
+                        desc: "硅谷流行的'一人企业'模式，极简组织结构降低对外依赖",
+                        url: "https://blog.csdn.net/weixin_42610673/article/details/156388529"
+                    },
+                    {
+                        title: "从产品经理到开源作者：我的技术创业心路历程",
+                        desc: "大龄产品经理技术创业转型，从开源项目到AI时代重构",
+                        url: "https://zhuanlan.zhihu.com/p/1926613608294496072"
+                    }
+                ]
+            }
+        ]
+    },
     "2026-02-17": {
         date: "2026年2月17日",
         updateTime: "2026-02-17 17:35",
