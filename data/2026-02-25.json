@@ -1,0 +1,72 @@
+{
+    "date": "2026年2月25日",
+    "updateTime": "2026-02-25 08:00",
+    "categories": [
+        {
+            "id": "ai",
+            "name": "AI科技动态",
+            "icon": "🤖",
+            "items": [
+                {
+                    "title": "DeepSeek-R1-Distill性能评测出炉",
+                    "desc": "DeepSeek发布的R1蒸馏小模型在数学推理和代码能力上超越同尺寸竞品，32B版本媲美GPT-4o，引发行业对模型压缩技术的关注。",
+                    "url": "https://www.deepseek.com/"
+                },
+                {
+                    "title": "月之暗面估值超100亿美金",
+                    "desc": "Kimi母公司月之暗面完成新一轮融资，估值突破100亿美金，欧洲背景海外基金参与投资，国产大模型三强格局初显。",
+                    "url": "https://36kr.com/p/3688162369908611"
+                },
+                {
+                    "title": "谷歌Gemini 2.5 Pro提前曝光",
+                    "desc": "Google下一代模型Gemini 2.5 Pro内测信息流出，多模态能力大幅提升，代码和推理能力或超越Claude 3.7 Sonnet。",
+                    "url": "https://blog.google/products/gemini/"
+                }
+            ]
+        },
+        {
+            "id": "ecommerce",
+            "name": "跨境电商",
+            "icon": "🛒",
+            "items": [
+                {
+                    "title": "TikTok Shop英国跨境POP正式开放",
+                    "desc": "TikTok Shop英区跨境自运营(POP)今日正式开放入驻，新商可享受90天佣金减免+流量扶持，抢占欧洲市场先机。",
+                    "url": "https://seller.tiktokglobalshop.com/"
+                },
+                {
+                    "title": "亚马逊美国站FBA费用再调整",
+                    "desc": "3月起亚马逊美国站执行新版FBA费用，大件商品配送费下调，但仓储利用率附加费门槛提高，卖家需重新核算成本。",
+                    "url": "https://sellercentral.amazon.com/"
+                },
+                {
+                    "title": "Temu欧盟半托管扩展至7国",
+                    "desc": "Temu半托管模式新增意大利、西班牙站点，欧洲市场总数达7国，本地发货时效缩短至3-5天，提升买家体验。",
+                    "url": "https://www.temu.com/"
+                }
+            ]
+        },
+        {
+            "id": "product",
+            "name": "产品/创业",
+            "icon": "💡",
+            "items": [
+                {
+                    "title": "独立开发者月入$60K方法论更新",
+                    "desc": "开发者Pieter Levels公布最新收入数据，PhotoAI月收突破$60K，验证了'小工具+垂直赛道'模式的持续盈利能力。",
+                    "url": "https://twitter.com/levelsio"
+                },
+                {
+                    "title": "AI Agent落地元年：ToB先行",
+                    "desc": "a16z最新报告指出，2025年AI Agent在企业服务领域率先落地，客服、HR、销售自动化成为三大热门方向。",
+                    "url": "https://a16z.com/ai-agents/"
+                },
+                {
+                    "title": "中国AI下沉市场：银发经济新机会",
+                    "desc": "豆包、文心一言等国产AI在中老年用户中渗透率快速提升，拜年视频、健康管理、副业培训成三大使用场景。",
+                    "url": "https://36kr.com/p/3688057493008005"
+                }
+            ]
+        }
+    ]
+}
