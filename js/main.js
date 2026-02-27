@@ -1,5 +1,77 @@
 // 日报数据
 const briefData = {
+    "2026-02-27": {
+        date: "2026年2月27日",
+        updateTime: "2026-02-27 08:05",
+        categories: [
+            {
+                id: "ai",
+                name: "AI科技动态",
+                icon: "🤖",
+                items: [
+                    {
+                        title: "OpenAI发布GPT-4.5：情商最高的AI模型",
+                        desc: "OpenAI推出GPT-4.5研究预览版，拥有更强的情感理解和创造性写作能力，在创意写作和日常对话方面表现更自然。",
+                        url: "https://openai.com/"
+                    },
+                    {
+                        title: "DeepSeek开源周：连续5天重磅发布",
+                        desc: "DeepSeek宣布开源周，将陆续开源FlashMLA、DeepEP、DeepGEMM等核心库，降低大模型推理成本。",
+                        url: "https://www.deepseek.com/"
+                    },
+                    {
+                        title: "苹果确认WWDC 2026：AI全家桶将亮相",
+                        desc: "苹果宣布WWDC 2026将于6月举行，Siri大升级、端侧AI能力增强、AI应用生态将全面开放。",
+                        url: "https://developer.apple.com/wwdc26/"
+                    }
+                ]
+            },
+            {
+                id: "ecommerce",
+                name: "跨境电商",
+                icon: "🛒",
+                items: [
+                    {
+                        title: "TikTok Shop美国站开放跨境直邮",
+                        desc: "TikTok Shop美区进一步开放跨境直邮权限，更多中国卖家可直接入驻，抢占美国社交电商红利。",
+                        url: "https://seller.tiktokglobalshop.com/"
+                    },
+                    {
+                        title: "SHEIN半托管模式扩至欧洲五国",
+                        desc: "SHEIN半托管业务扩展至德国、法国、意大利、西班牙、英国，欧洲本土化运营加速。",
+                        url: "https://www.shein.com/"
+                    },
+                    {
+                        title: "阿里国际站AI翻译覆盖40种语言",
+                        desc: "阿里国际站升级AI翻译能力，支持40种语言实时翻译，小语种市场开拓门槛大幅降低。",
+                        url: "https://www.alibaba.com/"
+                    }
+                ]
+            },
+            {
+                id: "product",
+                name: "产品/创业",
+                icon: "💡",
+                items: [
+                    {
+                        title: "Manus AI：全球首款通用Agent引爆行业",
+                        desc: "Monica团队发布Manus AI，可独立完成简历筛选、股票分析、旅行规划等复杂任务，邀请码一码难求。",
+                        url: "https://manus.im/"
+                    },
+                    {
+                        title: "Claude 3.7 Sonnet代码能力全面评测",
+                        desc: "实测显示Claude 3.7在复杂项目理解和多文件重构上超越Cursor，AI编程工具格局或将重塑。",
+                        url: "https://www.anthropic.com/"
+                    },
+                    {
+                        title: "AI创业新趋势：垂直Agent赛道崛起",
+                        desc: "从通用大模型转向垂直领域Agent成为新共识，法律、医疗、财税等专业化Agent迎来爆发期。",
+                        url: "https://www.ycombinator.com/"
+                    }
+                ]
+            }
+        ]
+    },
     "2026-02-26": {
         date: "2026年2月26日",
         updateTime: "2026-02-26 15:04",
