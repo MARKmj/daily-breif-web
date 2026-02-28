@@ -1,0 +1,72 @@
+{
+    "date": "2026年2月28日",
+    "updateTime": "2026-02-28 08:05",
+    "categories": [
+        {
+            "id": "ai",
+            "name": "AI科技动态",
+            "icon": "🤖",
+            "items": [
+                {
+                    "title": "Claude 3.7全面开放：编程能力再升级",
+                    "desc": "Anthropic正式开放Claude 3.7 Sonnet，在复杂代码重构、多文件协作和debug能力上显著优于前代，开发者反馈代码生成准确率提升35%。",
+                    "url": "https://www.anthropic.com/"
+                },
+                {
+                    "title": "OpenAI发布Operator：浏览器Agent正式上线",
+                    "desc": "OpenAI推出Operator浏览器Agent，可独立完成购物、订餐、表单填写等任务，标志着AI从聊天工具向行动代理的关键转变。",
+                    "url": "https://openai.com/"
+                },
+                {
+                    "title": "Google Gemini 2.0 Pro向个人用户开放",
+                    "desc": "Gemini 2.0 Pro版本正式面向个人用户开放，支持200万token上下文，长文档分析和视频理解能力大幅提升。",
+                    "url": "https://gemini.google.com/"
+                }
+            ]
+        },
+        {
+            "id": "ecommerce",
+            "name": "跨境电商",
+            "icon": "🛒",
+            "items": [
+                {
+                    "title": "Temu启动半托管模式：物流时效大幅提升",
+                    "desc": "Temu正式上线半托管业务，卖家可使用本地仓发货，配送时效从7-10天缩短至2-3天，用户转化率预计提升40%。",
+                    "url": "https://www.temu.com/"
+                },
+                {
+                    "title": "亚马逊FBA费用调整：轻小商品迎利好",
+                    "desc": "亚马逊宣布3月起调整FBA配送费用，轻小商品配送费平均降低15%，低价商品卖家成本压力减轻。",
+                    "url": "https://sellercentral.amazon.com/"
+                },
+                {
+                    "title": "TikTok Shop英区开放全托管模式",
+                    "desc": "TikTok Shop英国站开放全托管入驻，平台负责运营和物流，商家只需供货，降低跨境运营门槛。",
+                    "url": "https://seller.tiktokglobalshop.com/"
+                }
+            ]
+        },
+        {
+            "id": "product",
+            "name": "产品/创业",
+            "icon": "💡",
+            "items": [
+                {
+                    "title": "Cursor估值破10亿：AI编程工具赛道升温",
+                    "desc": "Cursor宣布完成新一轮融资，估值突破10亿美元，AI辅助编程工具成为2026年最热门的创业赛道之一。",
+                    "url": "https://cursor.com/"
+                },
+                {
+                    "title": "独立开发者月入$50K案例走红推特",
+                    "desc": "一位独立开发者分享其AI写作工具月收入突破5万美元的经历，产品仅有3个核心功能却精准解决用户痛点。",
+                    "url": "https://twitter.com/"
+                },
+                {
+                    "title": "Notion AI发布Workflow功能：自动化办公新范式",
+                    "desc": "Notion推出AI Workflow功能，用户可通过自然语言创建自动化流程，进一步模糊文档与应用的边界。",
+                    "url": "https://notion.so/"
+                }
+            ]
+        }
+    ]
+}
