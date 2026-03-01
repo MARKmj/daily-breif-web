@@ -1,5 +1,77 @@
 // 日报数据
 const briefData = {
+    "2026-03-01": {
+        date: "2026年3月1日",
+        updateTime: "2026-03-01 08:05",
+        categories: [
+            {
+                id: "ai",
+                name: "AI科技动态",
+                icon: "🤖",
+                items: [
+                    {
+                        title: "OpenAI发布GPT-4.5：情商最高的AI模型",
+                        desc: "OpenAI推出GPT-4.5研究预览版，拥有更强的情感理解和创造性写作能力，在创意写作和日常对话方面表现更自然。",
+                        url: "https://openai.com/"
+                    },
+                    {
+                        title: "Anthropic计划推出Claude 4系列",
+                        desc: "Anthropic预告下一代Claude 4模型，推理能力和代码生成将有质的飞跃，预计3月中下旬发布预览版。",
+                        url: "https://www.anthropic.com/"
+                    },
+                    {
+                        title: "DeepSeek开源周持续发布核心组件",
+                        desc: "DeepSeek宣布连续5天开源重磅项目，FlashMLA、DeepEP等推理优化库已发布，大幅降低大模型部署成本。",
+                        url: "https://www.deepseek.com/"
+                    }
+                ]
+            },
+            {
+                id: "ecommerce",
+                name: "跨境电商",
+                icon: "🛒",
+                items: [
+                    {
+                        title: "亚马逊3月FBA新费率正式生效",
+                        desc: "亚马逊美国站新版FBA配送费今日起执行，轻小商品配送费平均降低15%，大件商品仓储费有所上调。",
+                        url: "https://sellercentral.amazon.com/"
+                    },
+                    {
+                        title: "TikTok Shop美区开放更多跨境直邮名额",
+                        desc: "TikTok Shop美区进一步放宽跨境直邮入驻限制，新入驻卖家可享受90天佣金减免+官方流量扶持。",
+                        url: "https://seller.tiktokglobalshop.com/"
+                    },
+                    {
+                        title: "Temu日本站半托管订单量破百万",
+                        desc: "Temu日本站半托管模式上线两周订单量突破100万单，本地发货时效2-3天成核心竞争力。",
+                        url: "https://www.temu.com/"
+                    }
+                ]
+            },
+            {
+                id: "product",
+                name: "产品/创业",
+                icon: "💡",
+                items: [
+                    {
+                        title: "AI编程工具Windsurf估值超20亿美元",
+                        desc: "Codeium旗下Windsurf完成新一轮融资，估值突破20亿美元，AI编程赛道竞争进入白热化阶段。",
+                        url: "https://codeium.com/windsurf"
+                    },
+                    {
+                        title: "独立开发者月入$100K方法论走红",
+                        desc: "开发者分享AI工具出海经验：垂直场景+付费墙前置+SEO流量，月收入突破10万美元。",
+                        url: "https://www.indiehackers.com/"
+                    },
+                    {
+                        title: "小红书AI博主矩阵玩法升级",
+                        desc: "一人运营100个AI数字人账号，通过内容工厂+投放自动化，月引流私域超2万，新型流量打法成熟。",
+                        url: "https://www.xiaohongshu.com/"
+                    }
+                ]
+            }
+        ]
+    },
     "2026-02-28": {
         date: "2026年2月28日",
         updateTime: "2026-02-28 08:05",
