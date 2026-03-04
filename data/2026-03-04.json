@@ -1,0 +1,72 @@
+{
+    "date": "2026年3月4日",
+    "updateTime": "2026-03-04 08:05",
+    "categories": [
+        {
+            "id": "ai",
+            "name": "AI科技动态",
+            "icon": "🤖",
+            "items": [
+                {
+                    "title": "OpenAI GPT-4.5全面开放：情商与创意双升级",
+                    "desc": "GPT-4.5正式向所有ChatGPT Plus用户开放，在情感理解、创意写作和日常对话方面表现更自然，幻觉率降低40%。",
+                    "url": "https://openai.com/"
+                },
+                {
+                    "title": "Claude 4系列开发者预览版泄露",
+                    "desc": "Anthropic Claude 4内测信息流出，多模态理解和推理能力大幅提升，代码生成准确率达新高，预计3月中旬正式发布。",
+                    "url": "https://www.anthropic.com/"
+                },
+                {
+                    "title": "DeepSeek开源周收官：5大核心组件全部开源",
+                    "desc": "DeepSeek开源周圆满结束，FlashMLA、DeepEP、DeepGEMM、3FS、Smallpond五大核心库全部开源，大模型推理成本有望降低70%。",
+                    "url": "https://www.deepseek.com/"
+                }
+            ]
+        },
+        {
+            "id": "ecommerce",
+            "name": "跨境电商",
+            "icon": "🛒",
+            "items": [
+                {
+                    "title": "TikTok Shop德国站正式上线：欧洲市场新蓝海",
+                    "desc": "TikTok Shop德国站3月初正式开放入驻，欧盟最大电商市场迎来中国卖家，首批入驻享受90天免佣金+专属流量扶持。",
+                    "url": "https://seller.tiktokglobalshop.com/"
+                },
+                {
+                    "title": "亚马逊3月FBA费用新政落地：轻小商品受益",
+                    "desc": "亚马逊美国站新版FBA费用今日起全面执行，轻小商品配送费平均降低15%，服装类目退货处理费大幅下调。",
+                    "url": "https://sellercentral.amazon.com/"
+                },
+                {
+                    "title": "Temu日本站半托管订单突破200万",
+                    "desc": "Temu日本站半托管模式上线一个月订单量突破200万单，本地发货时效2-3天成核心竞争力，跨境卖家涌入日本市场。",
+                    "url": "https://www.temu.com/"
+                }
+            ]
+        },
+        {
+            "id": "product",
+            "name": "产品/创业",
+            "icon": "💡",
+            "items": [
+                {
+                    "title": "Manus AI一码难求：通用Agent引爆创投圈",
+                    "desc": "Monica团队发布的Manus AI邀请码在二手平台被炒至数万元，可独立完成复杂任务的通用Agent成为2026年最热门的AI应用方向。",
+                    "url": "https://manus.im/"
+                },
+                {
+                    "title": "AI编程赛道白热化：Windsurf用户破千万",
+                    "desc": "Codeium旗下Windsurf月活用户突破1000万，成为增速最快的AI编程工具，与Cursor、GitHub Copilot形成三强格局。",
+                    "url": "https://codeium.com/windsurf"
+                },
+                {
+                    "title": "小红书AI矩阵玩法迭代：单账号月入5万成常态",
+                    "desc": "AI数字人+内容工厂+投放自动化的矩阵打法日趋成熟，头部玩家单人运营50个账号，月引流私域超3万，变现效率持续攀升。",
+                    "url": "https://www.xiaohongshu.com/"
+                }
+            ]
+        }
+    ]
+}

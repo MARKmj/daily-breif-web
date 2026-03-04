@@ -1,5 +1,77 @@
 // 日报数据
 const briefData = {
+    "2026-03-04": {
+        date: "2026年3月4日",
+        updateTime: "2026-03-04 08:05",
+        categories: [
+            {
+                id: "ai",
+                name: "AI科技动态",
+                icon: "🤖",
+                items: [
+                    {
+                        title: "OpenAI GPT-4.5全面开放：情商与创意双升级",
+                        desc: "GPT-4.5正式向所有ChatGPT Plus用户开放，在情感理解、创意写作和日常对话方面表现更自然，幻觉率降低40%。",
+                        url: "https://openai.com/"
+                    },
+                    {
+                        title: "Claude 4系列开发者预览版泄露",
+                        desc: "Anthropic Claude 4内测信息流出，多模态理解和推理能力大幅提升，代码生成准确率达新高，预计3月中旬正式发布。",
+                        url: "https://www.anthropic.com/"
+                    },
+                    {
+                        title: "DeepSeek开源周收官：5大核心组件全部开源",
+                        desc: "DeepSeek开源周圆满结束，FlashMLA、DeepEP、DeepGEMM、3FS、Smallpond五大核心库全部开源，大模型推理成本有望降低70%。",
+                        url: "https://www.deepseek.com/"
+                    }
+                ]
+            },
+            {
+                id: "ecommerce",
+                name: "跨境电商",
+                icon: "🛒",
+                items: [
+                    {
+                        title: "TikTok Shop德国站正式上线：欧洲市场新蓝海",
+                        desc: "TikTok Shop德国站3月初正式开放入驻，欧盟最大电商市场迎来中国卖家，首批入驻享受90天免佣金+专属流量扶持。",
+                        url: "https://seller.tiktokglobalshop.com/"
+                    },
+                    {
+                        title: "亚马逊3月FBA费用新政落地：轻小商品受益",
+                        desc: "亚马逊美国站新版FBA费用今日起全面执行，轻小商品配送费平均降低15%，服装类目退货处理费大幅下调。",
+                        url: "https://sellercentral.amazon.com/"
+                    },
+                    {
+                        title: "Temu日本站半托管订单突破200万",
+                        desc: "Temu日本站半托管模式上线一个月订单量突破200万单，本地发货时效2-3天成核心竞争力，跨境卖家涌入日本市场。",
+                        url: "https://www.temu.com/"
+                    }
+                ]
+            },
+            {
+                id: "product",
+                name: "产品/创业",
+                icon: "💡",
+                items: [
+                    {
+                        title: "Manus AI一码难求：通用Agent引爆创投圈",
+                        desc: "Monica团队发布的Manus AI邀请码在二手平台被炒至数万元，可独立完成复杂任务的通用Agent成为2026年最热门的AI应用方向。",
+                        url: "https://manus.im/"
+                    },
+                    {
+                        title: "AI编程赛道白热化：Windsurf用户破千万",
+                        desc: "Codeium旗下Windsurf月活用户突破1000万，成为增速最快的AI编程工具，与Cursor、GitHub Copilot形成三强格局。",
+                        url: "https://codeium.com/windsurf"
+                    },
+                    {
+                        title: "小红书AI矩阵玩法迭代：单账号月入5万成常态",
+                        desc: "AI数字人+内容工厂+投放自动化的矩阵打法日趋成熟，头部玩家单人运营50个账号，月引流私域超3万，变现效率持续攀升。",
+                        url: "https://www.xiaohongshu.com/"
+                    }
+                ]
+            }
+        ]
+    },
     "2026-03-01": {
         date: "2026年3月1日",
         updateTime: "2026-03-01 08:05",
@@ -355,562 +427,6 @@ const briefData = {
                         title: "中国AI下沉市场：银发经济新机会",
                         desc: "豆包、文心一言等国产AI在中老年用户中渗透率快速提升，拜年视频、健康管理、副业培训成三大使用场景。",
                         url: "https://36kr.com/p/3688057493008005"
-                    }
-                ]
-            }
-        ]
-    },
-    "2026-02-24": {
-        date: "2026年2月24日",
-        updateTime: "2026-02-24 08:05",
-        categories: [
-            {
-                id: "ai",
-                name: "AI科技动态",
-                icon: "🤖",
-                items: [
-                    {
-                        title: "Claude 3.7 Sonnet发布",
-                        desc: "Anthropic发布Claude 3.7 Sonnet，采用混合推理模式，支持标准模式（快速响应）和扩展模式（深度思考）。在数学、物理、指令遵循和编码任务上表现突出。",
-                        url: "https://www.anthropic.com/news/claude-3-7-sonnet"
-                    },
-                    {
-                        title: "OpenAI GPT-4.5即将发布",
-                        desc: "Sam Altman确认GPT-4.5将在数周内发布，o3模型也将随后推出。公司更注重提升模型推理能力和降低使用成本。",
-                        url: "https://openai.com/blog"
-                    },
-                    {
-                        title: "Google Gemini 2.0 Pro开放",
-                        desc: "Google向所有用户开放Gemini 2.0 Pro Experimental模型，新增canvas功能支持代码协作和文档编辑。",
-                        url: "https://blog.google/products/gemini/"
-                    }
-                ]
-            },
-            {
-                id: "ecommerce",
-                name: "跨境电商",
-                icon: "🛒",
-                items: [
-                    {
-                        title: "TikTok Shop美区佣金调整",
-                        desc: "TikTok Shop美国站自3月1日起调整佣金结构，美妆类目佣金从8%降至6%，鼓励更多卖家入驻。",
-                        url: "https://seller-us.tiktok.com/"
-                    },
-                    {
-                        title: "亚马逊推出AI Listing工具",
-                        desc: "亚马逊发布新的AI工具，可自动生成产品标题、描述和关键词，支持多语言翻译，帮助卖家提升Listing质量。",
-                        url: "https://sellercentral.amazon.com/"
-                    },
-                    {
-                        title: "Temu半托管模式扩展",
-                        desc: "Temu半托管模式扩展至欧洲5国，卖家可自主选择物流，平台负责流量和客服，降低运营门槛。",
-                        url: "https://www.temu.com/"
-                    }
-                ]
-            },
-            {
-                id: "product",
-                name: "产品/创业",
-                icon: "💡",
-                items: [
-                    {
-                        title: "独立开发者月入$50K案例",
-                        desc: "开发者Pieter Levels分享最新收入数据，PhotoAI月收入突破$50K，验证了AI工具垂直赛道的盈利潜力。",
-                        url: "https://twitter.com/levelsio"
-                    },
-                    {
-                        title: "AI Agents创业指南发布",
-                        desc: "a16z发布AI Agents创业指南，预测2025年将是Agent落地元年，建议创业者关注垂直场景和企业服务。",
-                        url: "https://a16z.com/ai-agents/"
-                    },
-                    {
-                        title: "Cursor使用量增长300%",
-                        desc: "AI代码编辑器Cursor发布年度数据，DAU增长300%，成为独立开发者和初创公司的首选开发工具。",
-                        url: "https://cursor.com/blog"
-                    }
-                ]
-            }
-        ]
-    },
-    "2026-02-22": {
-        date: "2026年2月22日",
-        updateTime: "2026-02-22 08:05",
-        categories: [
-            {
-                id: "ai",
-                name: "AI科技动态",
-                icon: "🤖",
-                items: [
-                    {
-                        title: "OpenAI发布新一代Agent框架",
-                        desc: "支持多步骤任务执行，可自主浏览网页、操作软件，AI Agent进入实用化阶段",
-                        url: "https://openai.com/blog"
-                    },
-                    {
-                        title: "Claude 4系列即将发布",
-                        desc: "Anthropic预告下一代模型，推理能力和代码生成将有质的飞跃",
-                        url: "https://www.anthropic.com/news"
-                    },
-                    {
-                        title: "国内大模型价格战持续",
-                        desc: "字节、百度、阿里纷纷下调API价格，AI应用开发成本大幅降低",
-                        url: "https://www.36kr.com/"
-                    },
-                    {
-                        title: "AI编程工具市场格局变化",
-                        desc: "Cursor、Windsurf、GitHub Copilot三强争霸，开发者效率工具迎来新一轮洗牌",
-                        url: "https://www.infoq.cn/"
-                    }
-                ]
-            },
-            {
-                id: "ecommerce",
-                name: "跨境电商",
-                icon: "🛒",
-                items: [
-                    {
-                        title: "TikTok Shop美区政策收紧",
-                        desc: "新入驻商家审核趋严，合规运营成为跨境卖家首要任务",
-                        url: "https://seller.tiktokglobalshop.com/"
-                    },
-                    {
-                        title: "亚马逊春季大促即将开启",
-                        desc: "3月大促活动报名已启动，选品和库存准备需提前规划",
-                        url: "https://sellercentral.amazon.com/"
-                    },
-                    {
-                        title: "Temu半托管模式扩展",
-                        desc: "欧洲多国开放半托管入驻，物流时效成为核心竞争力",
-                        url: "https://www.temu.com/"
-                    },
-                    {
-                        title: "独立站SEO策略更新",
-                        desc: "Google算法调整影响排名，内容质量和用户体验成关键",
-                        url: "https://developers.google.com/"
-                    }
-                ]
-            },
-            {
-                id: "product",
-                name: "产品/创业",
-                icon: "💡",
-                items: [
-                    {
-                        title: "AI工具出海新趋势",
-                        desc: "垂直领域小工具更易变现，订阅模式仍是主流盈利方式",
-                        url: "https://www.producthunt.com/"
-                    },
-                    {
-                        title: "一人公司创业指南2026",
-                        desc: "AI赋能下的超级个体，如何用最小团队实现最大产出",
-                        url: "https://www.indiehackers.com/"
-                    },
-                    {
-                        title: "SaaS产品冷启动方法论",
-                        desc: "从0到1000用户的实战路径，内容营销和社区运营双轮驱动",
-                        url: "https://www.woshipm.com/"
-                    },
-                    {
-                        title: "产品经理AI技能升级",
-                        desc: "Prompt工程、AI原型设计、数据驱动决策成为必备能力",
-                        url: "https://zhuanlan.zhihu.com/"
-                    }
-                ]
-            }
-        ]
-    },
-    "2026-02-21": {
-        date: "2026年2月21日",
-        updateTime: "2026-02-21 08:05",
-        categories: [
-            {
-                id: "ai",
-                name: "AI科技动态",
-                icon: "🤖",
-                items: [
-                    {
-                        title: "谷歌Gemini 3.1 Pro新王登场",
-                        desc: "一口气手搓Win11操作系统，造出模拟城市app，SVG效果绝了，性能暴增价格不变",
-                        url: "https://36kr.com/p/3691070216449923"
-                    },
-                    {
-                        title: "李飞飞再融70亿，估值350亿",
-                        desc: "AI教母李飞飞创办的World Labs再获巨额融资，空间智能方向持续受资本追捧",
-                        url: "https://36kr.com/p/3691301752909444"
-                    },
-                    {
-                        title: "春晚「带货」新物种：具身机器人何以被疯抢",
-                        desc: "春晚机器人爆火出圈，中国智造的「机器人叙事」引发产业热议",
-                        url: "https://36kr.com/p/3691402458918533"
-                    },
-                    {
-                        title: "谷歌三巨头同台：未来5年，AI最大变量是什么？",
-                        desc: "三位谷歌核心人物首次同台，谈的不是技术本身，而是技术之外：现实世界，真的跟得上吗？",
-                        url: "https://36kr.com/p/3690927187898886"
-                    },
-                    {
-                        title: "Anthropic新模型杀疯了：性能持平价格大降80%",
-                        desc: "Sonnet 4.6发布，是时候该给模型重新定价了",
-                        url: "https://36kr.com/p/3688350823100935"
-                    }
-                ]
-            },
-            {
-                id: "ecommerce",
-                name: "跨境电商",
-                icon: "🛒",
-                items: [
-                    {
-                        title: "一年流入9800名百万富翁：迪拜凭什么？",
-                        desc: "迪拜成为中国企业出海的重要据点，「迪拜商业论坛·中国」5月亮相深圳",
-                        url: "https://36kr.com/p/3691193299365768"
-                    },
-                    {
-                        title: "港交所主席：排队等候上市的还有488家",
-                        desc: "2026年以来香港已有24只IPO上市，集资额突破870亿港元，市场活跃度创新高",
-                        url: "https://36kr.com/newsflashes"
-                    }
-                ]
-            },
-            {
-                id: "product",
-                name: "产品/创业",
-                icon: "💡",
-                items: [
-                    {
-                        title: "我在河南用AI鉴定玉石，8个月收入上百万",
-                        desc: "「老师傅」把持的行业，迎面撞上AI新浪潮，传统行业+AI的变现新路径",
-                        url: "https://36kr.com/p/3691009007071112"
-                    },
-                    {
-                        title: "2026最火「搞钱」赛道，单量激增400％",
-                        desc: "新玩家搅动万亿市场，年入数百万的创业机会涌现",
-                        url: "https://36kr.com/p/3690946157178752"
-                    },
-                    {
-                        title: "豆包千问疯狂撒钱，月之暗面疯狂搞钱",
-                        desc: "月之暗面估值超100亿美金的新一轮融资已收到多家机构意向，包括欧洲背景的海外基金",
-                        url: "https://36kr.com/p/3688162369908611"
-                    },
-                    {
-                        title: "大厂AI下沉：中老年玩得比年轻人还溜",
-                        desc: "从拜年视频到副业搞钱，中老年群体正在成为AI应用的新增量市场",
-                        url: "https://36kr.com/p/3688057493008005"
-                    }
-                ]
-            }
-        ]
-    },
-    "2026-02-20": {
-        date: "2026年2月20日",
-        updateTime: "2026-02-20 08:04",
-        categories: [
-            {
-                id: "ai",
-                name: "AI科技动态",
-                icon: "🤖",
-                items: [
-                    {
-                        title: "DeepSeek-V3更新：推理能力再提升",
-                        desc: "DeepSeek发布V3模型更新，编程和数学推理能力显著增强，API价格保持稳定",
-                        url: "https://www.deepseek.com/"
-                    },
-                    {
-                        title: "Claude 3.7 Sonnet发布：混合推理模型",
-                        desc: "Anthropic发布Claude 3.7 Sonnet，支持标准模式和扩展思考模式，代码能力大幅提升",
-                        url: "https://www.anthropic.com/news/claude-3-7-sonnet"
-                    },
-                    {
-                        title: "OpenAI GPT-4.5研发进展曝光",
-                        desc: "Sam Altman透露GPT-4.5（代号Orion）即将发布，将是最后一个非思维链模型",
-                        url: "https://openai.com/blog"
-                    }
-                ]
-            },
-            {
-                id: "ecommerce",
-                name: "跨境电商",
-                icon: "🛒",
-                items: [
-                    {
-                        title: "TikTok Shop英国跨境POP开放入驻",
-                        desc: "TikTok Shop英区跨境自运营(POP)预计2月26日正式开放入驻，新商激励政策公布",
-                        url: "https://seller.tiktokglobalshop.com/"
-                    },
-                    {
-                        title: "亚马逊2025年FBA费用调整生效",
-                        desc: "2月起亚马逊执行新FBA费用标准，低库存费、退货处理费有调整",
-                        url: "https://sellercentral.amazon.com/"
-                    },
-                    {
-                        title: "Temu欧盟站点扩张计划",
-                        desc: "Temu计划2025年在欧盟新增5个站点，半托管模式成为跨境新趋势",
-                        url: "https://www.temu.com/"
-                    }
-                ]
-            },
-            {
-                id: "product",
-                name: "产品/创业",
-                icon: "💡",
-                items: [
-                    {
-                        title: "AI Agent创业赛道热度攀升",
-                        desc: "2025年AI Agent成为创投热点，垂直领域Agent更受资本青睐",
-                        url: "https://www.36kr.com/"
-                    },
-                    {
-                        title: "独立开发者出海：工具型SaaS更易变现",
-                        desc: "2025年出海趋势观察，小工具+订阅模式成为独立开发者首选",
-                        url: "https://www.woshipm.com/"
-                    },
-                    {
-                        title: "产品方法论：AI时代的PMF新定义",
-                        desc: "AI原生产品的市场适配逻辑与传统软件有何不同",
-                        url: "https://zhuanlan.zhihu.com/"
-                    }
-                ]
-            }
-        ]
-    },
-    "2026-02-18": {
-        date: "2026年2月18日",
-        updateTime: "2026-02-18 08:00",
-        categories: [
-            {
-                id: "ai",
-                name: "AI科技动态",
-                icon: "🤖",
-                items: [
-                    {
-                        title: "回顾2025年：人工智能领域有哪些最值得关注的议题？",
-                        desc: "世界经济论坛发布2025年AI领域重要议题回顾，涵盖AI治理、能源挑战、监管沙盒等",
-                        url: "https://cn.weforum.org/stories/2026/01/the-top-ai-stories-from-2025-cn/"
-                    },
-                    {
-                        title: "2025年人工智能四大发展趋势",
-                        desc: "DeepSeek-R1开源模型崛起，中国AI强势占据第二席，推理模型取得重大突破",
-                        url: "http://www.news.cn/liangzi/20260107/cc829b2b09b9403099eaabb676be9acc/c.html"
-                    },
-                    {
-                        title: "2025年六大AI趋势展望 - Microsoft Research",
-                        desc: "AI代理将拥有更高自主性，小语言模型性能提升，AI助力科学研究突破",
-                        url: "https://www.microsoft.com/en-us/research/articles/6-ai-trends-in-2025/"
-                    }
-                ]
-            },
-            {
-                id: "ecommerce",
-                name: "跨境电商",
-                icon: "🛒",
-                items: [
-                    {
-                        title: "TikTok Shop跨境电商卖家必读：2025年政策解读",
-                        desc: "墨西哥、巴西、日本站相继上线，欧盟东南亚入驻限制放宽",
-                        url: "https://www.eccang.com/news/4546"
-                    },
-                    {
-                        title: "2025跨境十字路口，传统电商向左，TikTok Shop向右",
-                        desc: "TikTok Shop英区跨境自运营(POP)预计2月26日正式开放入驻",
-                        url: "https://zhuanlan.zhihu.com/p/26588113708"
-                    },
-                    {
-                        title: "美国市场TikTok Shop政策更新",
-                        desc: "跨境自运营新商启航激励政策解读",
-                        url: "https://docs.feishu.cn/v/wiki/ICT4wxsqQicYCWkLEAicv9bRn1g/at"
-                    }
-                ]
-            },
-            {
-                id: "product",
-                name: "产品/创业",
-                icon: "💡",
-                items: [
-                    {
-                        title: "不投广告也能把App做出海：独立开发者的冷启动实战路线",
-                        desc: "2025年App出海新思路，不靠广告靠内容和社区",
-                        url: "https://www.woshipm.com/operate/6307088.html"
-                    },
-                    {
-                        title: "产品经理的'AI+创业'指南，一人顶一个团队",
-                        desc: "硅谷流行的'一人企业'模式，极简组织结构降低对外依赖",
-                        url: "https://blog.csdn.net/weixin_42610673/article/details/156388529"
-                    },
-                    {
-                        title: "从产品经理到开源作者：我的技术创业心路历程",
-                        desc: "大龄产品经理技术创业转型，从开源项目到AI时代重构",
-                        url: "https://zhuanlan.zhihu.com/p/1926613608294496072"
-                    }
-                ]
-            }
-        ]
-    },
-    "2026-02-17": {
-        date: "2026年2月17日",
-        updateTime: "2026-02-17 17:35",
-        categories: [
-            {
-                id: "ai",
-                name: "AI科技动态",
-                icon: "🤖",
-                items: [
-                    {
-                        title: "2025年10月19日全球AI前沿动态",
-                        desc: "国内讯飞星火、蚂蚁Ling-1T等模型突破，字节Self-Forcing++实现4分钟长视频生成",
-                        url: "https://blog.csdn.net/ld326/article/details/153597090"
-                    },
-                    {
-                        title: "回顾2025年：人工智能领域最值得关注的议题",
-                        desc: "世界经济论坛发布2025年AI领域重要议题回顾",
-                        url: "https://cn.weforum.org/stories/2026/01/the-top-ai-stories-from-2025-cn/"
-                    },
-                    {
-                        title: "2025年人工智能四大发展趋势",
-                        desc: "据《时代》双周刊报道，AI在2025年的四大发展趋势解读",
-                        url: "http://www.news.cn/liangzi/20260107/cc829b2b09b9403099eaabb676be9acc/c.html"
-                    }
-                ]
-            },
-            {
-                id: "ecommerce",
-                name: "跨境电商",
-                icon: "🛒",
-                items: [
-                    {
-                        title: "TikTok Shop 加强内容质量管控",
-                        desc: "2025年跨境卖家合规运营新规解读与应对策略",
-                        url: "https://www.ingstart.com/blog/29319.html"
-                    },
-                    {
-                        title: "2025 TikTok Shop入驻全流程及注意事项",
-                        desc: "飞跨浏览器整理的跨境入驻指南",
-                        url: "https://www.feikua.net/knowledge/1037.html"
-                    },
-                    {
-                        title: "跨境电商新风口：2025年TikTok Shop发展趋势解读",
-                        desc: "2025年TikTok Shop全球GMV突破232亿美元，覆盖17个站点",
-                        url: "https://www.kuajingyan.com/article/29842"
-                    }
-                ]
-            },
-            {
-                id: "product",
-                name: "产品/创业",
-                icon: "💡",
-                items: [
-                    {
-                        title: "独立开发者的2025：我为什么还在做客服系统",
-                        desc: "在2025年，投入到一个看起来并不'性感'的方向——客服系统的思考",
-                        url: "https://www.cnblogs.com/sheng_chao/p/19431954"
-                    },
-                    {
-                        title: "产品经理的'AI+创业'指南，一人顶一个团队",
-                        desc: "硅谷和独立开发者圈子正在流行的'一人企业'模式",
-                        url: "https://blog.csdn.net/weixin_42610673/article/details/156388529"
-                    },
-                    {
-                        title: "从产品经理到开源作者：我的技术创业心路历程",
-                        desc: "大龄产品经理的技术创业转型，从开源项目到AI时代重构",
-                        url: "https://zhuanlan.zhihu.com/p/1926613608294496072"
-                    }
-                ]
-            }
-        ]
-    },
-    "2026-02-16": {
-        date: "2026年2月16日",
-        updateTime: "2026-02-16 08:00",
-        categories: [
-            {
-                id: "ai",
-                name: "AI科技动态",
-                icon: "🤖",
-                items: [
-                    {
-                        title: "OpenAI发布GPT-4 Turbo新版本",
-                        desc: "性能提升，成本降低，支持更长上下文",
-                        url: "https://openai.com/blog"
-                    },
-                    {
-                        title: "Claude 3.5即将发布新功能",
-                        desc: "代码能力和推理能力大幅提升",
-                        url: "https://anthropic.com"
-                    }
-                ]
-            },
-            {
-                id: "ecommerce",
-                name: "跨境电商",
-                icon: "🛒",
-                items: [
-                    {
-                        title: "亚马逊Prime Day日期公布",
-                        desc: "卖家开始备货，这几类产品有望爆发",
-                        url: "https://sellercentral.amazon.com"
-                    },
-                    {
-                        title: "Temu全球扩张加速",
-                        desc: "新增多个欧洲站点，跨境卖家新机会",
-                        url: "https://temu.com"
-                    }
-                ]
-            },
-            {
-                id: "product",
-                name: "产品/创业",
-                icon: "💡",
-                items: [
-                    {
-                        title: "独立开发者月入$10K案例分享",
-                        desc: "一人公司如何靠AI工具变现，完整复盘",
-                        url: "https://twitter.com"
-                    },
-                    {
-                        title: "产品思维：从0到1方法论",
-                        desc: "大厂产品经理转型独立开发者的经验",
-                        url: "https://mp.weixin.qq.com"
-                    }
-                ]
-            }
-        ]
-    },
-    "2026-02-15": {
-        date: "2026年2月15日",
-        updateTime: "2026-02-15 08:00",
-        categories: [
-            {
-                id: "ai",
-                name: "AI科技动态",
-                icon: "🤖",
-                items: [
-                    {
-                        title: "Google Gemini多模态更新",
-                        desc: "直接挑战GPT-4V，图像理解能力增强",
-                        url: "https://blog.google"
-                    }
-                ]
-            },
-            {
-                id: "ecommerce",
-                name: "跨境电商",
-                icon: "🛒",
-                items: [
-                    {
-                        title: "Shein供应链优化新策略",
-                        desc: "快时尚跨境电商的供应链创新",
-                        url: "https://shein.com"
-                    }
-                ]
-            },
-            {
-                id: "product",
-                name: "产品/创业",
-                icon: "💡",
-                items: [
-                    {
-                        title: "AI SaaS创业机会分析",
-                        desc: "2025年最有潜力的AI创业方向",
-                        url: "https://producthunt.com"
                     }
                 ]
             }
